@@ -1,0 +1,22 @@
+# Frontend .gitignore
+
+# Node
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# Build outputs
+dist/
+build/
+/.vite
+/.cache
+
+# Logs
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
