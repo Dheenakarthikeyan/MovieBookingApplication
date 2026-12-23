@@ -1,0 +1,22 @@
+# Backend .gitignore
+
+# Node
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# Logs
+npm-debug.log*
+logs/
+*.log
+
+# Build outputs
+dist/
+build/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

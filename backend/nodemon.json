@@ -1,0 +1,9 @@
+{
+  "ignore": [
+    "data/*.sqlite",
+    "uploads/*",
+    "node_modules/*",
+    "package-lock.json"
+  ],
+  "delay": "1000"
+}
